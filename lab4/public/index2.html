@@ -1,0 +1,775 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NOVA X1 — Beyond Mobile</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #050505;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        /* NAVBAR */
+
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 100;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(5, 5, 5, 0.65);
+            backdrop-filter: blur(15px);
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: 800;
+            letter-spacing: 2px;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 35px;
+            list-style: none;
+        }
+
+        nav a {
+            color: #aaa;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: white;
+        }
+
+        .nav-btn {
+            padding: 10px 20px;
+            border: 1px solid #555;
+            border-radius: 30px;
+            color: white;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 120px 8% 70px;
+            position: relative;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            background: #4b00ff;
+            filter: blur(180px);
+            opacity: 0.25;
+            right: 10%;
+            top: 20%;
+        }
+
+        .hero-content {
+            width: 50%;
+            z-index: 2;
+        }
+
+        .tag {
+            display: inline-block;
+            padding: 8px 15px;
+            border: 1px solid #444;
+            border-radius: 30px;
+            color: #aaa;
+            margin-bottom: 25px;
+            font-size: 14px;
+        }
+
+        h1 {
+            font-size: clamp(55px, 8vw, 110px);
+            line-height: 0.95;
+            letter-spacing: -5px;
+        }
+
+        h1 span {
+            color: #7c4dff;
+        }
+
+        .hero p {
+            color: #999;
+            font-size: 18px;
+            line-height: 1.7;
+            max-width: 550px;
+            margin: 30px 0;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+        }
+
+        .primary {
+            background: white;
+            color: black;
+            padding: 15px 28px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .primary:hover {
+            transform: translateY(-3px);
+        }
+
+        .secondary {
+            border: 1px solid #444;
+            color: white;
+            padding: 15px 28px;
+            border-radius: 30px;
+            text-decoration: none;
+        }
+
+        /* PHONE */
+
+        .phone-container {
+            width: 40%;
+            display: flex;
+            justify-content: center;
+            z-index: 2;
+        }
+
+        .phone {
+            width: 290px;
+            height: 580px;
+            border-radius: 45px;
+            background: linear-gradient(145deg, #242424, #080808);
+            border: 3px solid #444;
+            box-shadow:
+                0 0 50px rgba(124, 77, 255, 0.25),
+                0 40px 100px rgba(0, 0, 0, 0.8);
+            padding: 10px;
+            position: relative;
+            transform: rotate(8deg);
+            animation: float 5s ease-in-out infinite;
+        }
+
+        .screen {
+            width: 100%;
+            height: 100%;
+            border-radius: 37px;
+            background:
+                radial-gradient(circle at 30% 30%, #7447ff, transparent 30%),
+                radial-gradient(circle at 70% 70%, #ff3d81, transparent 25%),
+                linear-gradient(145deg, #080012, #090909);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .dynamic-island {
+            position: absolute;
+            top: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 90px;
+            height: 25px;
+            background: #000;
+            border-radius: 20px;
+        }
+
+        .screen-text {
+            position: absolute;
+            bottom: 50px;
+            left: 25px;
+        }
+
+        .screen-text small {
+            color: #ccc;
+        }
+
+        .screen-text h2 {
+            font-size: 45px;
+            margin-top: 5px;
+        }
+
+        @keyframes float {
+            0%, 100% {
+                transform: rotate(8deg) translateY(0);
+            }
+
+            50% {
+                transform: rotate(8deg) translateY(-20px);
+            }
+        }
+
+        /* STATS */
+
+        .stats {
+            padding: 50px 8%;
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            border-top: 1px solid #222;
+            border-bottom: 1px solid #222;
+        }
+
+        .stat {
+            text-align: center;
+            border-right: 1px solid #222;
+        }
+
+        .stat:last-child {
+            border: none;
+        }
+
+        .stat h3 {
+            font-size: 32px;
+        }
+
+        .stat p {
+            color: #777;
+            margin-top: 8px;
+        }
+
+        /* FEATURES */
+
+        .features {
+            padding: 130px 8%;
+        }
+
+        .section-heading {
+            max-width: 650px;
+            margin-bottom: 70px;
+        }
+
+        .section-heading h2 {
+            font-size: 55px;
+            letter-spacing: -2px;
+        }
+
+        .section-heading p {
+            color: #888;
+            margin-top: 20px;
+            line-height: 1.7;
+        }
+
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .feature {
+            min-height: 280px;
+            padding: 35px;
+            border: 1px solid #222;
+            border-radius: 25px;
+            background: linear-gradient(145deg, #111, #080808);
+            transition: 0.3s;
+        }
+
+        .feature:hover {
+            transform: translateY(-8px);
+            border-color: #555;
+        }
+
+        .icon {
+            font-size: 35px;
+            margin-bottom: 50px;
+        }
+
+        .feature h3 {
+            font-size: 24px;
+            margin-bottom: 15px;
+        }
+
+        .feature p {
+            color: #777;
+            line-height: 1.6;
+        }
+
+        /* CAMERA */
+
+        .camera {
+            margin: 0 8% 100px;
+            padding: 80px;
+            border-radius: 35px;
+            background: linear-gradient(120deg, #161616, #090909);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 1px solid #222;
+        }
+
+        .camera-text {
+            max-width: 500px;
+        }
+
+        .camera-text h2 {
+            font-size: 55px;
+            margin-bottom: 20px;
+        }
+
+        .camera-text p {
+            color: #888;
+            line-height: 1.7;
+        }
+
+        .camera-spec {
+            font-size: 110px;
+            font-weight: 800;
+            color: #7c4dff;
+        }
+
+        /* PRICE */
+
+        .pricing {
+            padding: 100px 8%;
+            text-align: center;
+        }
+
+        .pricing h2 {
+            font-size: 60px;
+        }
+
+        .price-card {
+            max-width: 500px;
+            margin: 60px auto;
+            padding: 50px;
+            border: 1px solid #333;
+            border-radius: 30px;
+            background: linear-gradient(145deg, #151515, #090909);
+        }
+
+        .price {
+            font-size: 60px;
+            margin: 20px;
+        }
+
+        .price-card p {
+            color: #777;
+            margin-bottom: 30px;
+        }
+
+        /* CTA */
+
+        .cta {
+            margin: 50px 8% 100px;
+            padding: 100px 30px;
+            text-align: center;
+            border-radius: 40px;
+            background:
+                radial-gradient(circle at center, #301477, #090909 60%);
+        }
+
+        .cta h2 {
+            font-size: clamp(40px, 6vw, 75px);
+            margin-bottom: 25px;
+        }
+
+        .cta p {
+            color: #aaa;
+            margin-bottom: 35px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            border-top: 1px solid #222;
+            padding: 40px 8%;
+            display: flex;
+            justify-content: space-between;
+            color: #666;
+        }
+
+        /* MOBILE */
+
+        @media(max-width: 800px) {
+
+            nav ul {
+                display: none;
+            }
+
+            .hero {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .hero-content {
+                width: 100%;
+            }
+
+            .hero p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .buttons {
+                justify-content: center;
+            }
+
+            .phone-container {
+                width: 100%;
+                margin-top: 80px;
+            }
+
+            .stats {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 30px;
+            }
+
+            .stat:nth-child(2) {
+                border: none;
+            }
+
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .camera {
+                flex-direction: column;
+                text-align: center;
+                padding: 50px 25px;
+                gap: 50px;
+            }
+
+            .camera-text h2 {
+                font-size: 42px;
+            }
+
+            footer {
+                flex-direction: column;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <nav>
+        <div class="logo">NOVA</div>
+
+        <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#camera">Camera</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+        </ul>
+
+        <a href="#pricing" class="nav-btn">Pre-order</a>
+    </nav>
+
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="tag">
+                Introducing NOVA X1
+            </div>
+
+            <h1>
+                Beyond<br>
+                <span>Mobile.</span>
+            </h1>
+
+            <p>
+                Meet the smartphone designed for people who expect
+                more. Powerful performance, cinematic photography,
+                and a display that feels like the future.
+            </p>
+
+            <div class="buttons">
+                <a href="#pricing" class="primary">
+                    Pre-order now
+                </a>
+
+                <a href="#features" class="secondary">
+                    Explore X1
+                </a>
+            </div>
+
+        </div>
+
+
+        <!-- PHONE -->
+
+        <div class="phone-container">
+
+            <div class="phone">
+
+                <div class="screen">
+
+                    <div class="dynamic-island"></div>
+
+                    <div class="screen-text">
+                        <small>Tuesday</small>
+                        <h2>14:27</h2>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- STATS -->
+
+    <section class="stats">
+
+        <div class="stat">
+            <h3>6.8"</h3>
+            <p>AMOLED Display</p>
+        </div>
+
+        <div class="stat">
+            <h3>200MP</h3>
+            <p>Pro Camera</p>
+        </div>
+
+        <div class="stat">
+            <h3>5500</h3>
+            <p>mAh Battery</p>
+        </div>
+
+        <div class="stat">
+            <h3>120Hz</h3>
+            <p>Refresh Rate</p>
+        </div>
+
+    </section>
+
+
+    <!-- FEATURES -->
+
+    <section class="features" id="features">
+
+        <div class="section-heading">
+
+            <h2>
+                Built for<br>
+                everything.
+            </h2>
+
+            <p>
+                From gaming and photography to productivity and
+                entertainment, NOVA X1 is engineered to keep up
+                with whatever you throw at it.
+            </p>
+
+        </div>
+
+
+        <div class="feature-grid">
+
+            <div class="feature">
+
+                <div class="icon">⚡</div>
+
+                <h3>Extreme Performance</h3>
+
+                <p>
+                    Powered by our next-generation processor
+                    for faster apps, smoother gaming and
+                    effortless multitasking.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="icon">◉</div>
+
+                <h3>Pro Camera</h3>
+
+                <p>
+                    Capture incredibly detailed photos with
+                    advanced computational photography and
+                    cinematic video.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="icon">◈</div>
+
+                <h3>All-Day Battery</h3>
+
+                <p>
+                    A massive battery combined with intelligent
+                    power management keeps you going from morning
+                    until night.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="icon">✦</div>
+
+                <h3>120Hz Display</h3>
+
+                <p>
+                    Ultra-smooth scrolling and gaming on a
+                    vibrant AMOLED display with adaptive refresh.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="icon">🔒</div>
+
+                <h3>Privacy First</h3>
+
+                <p>
+                    Your data stays yours with hardware-level
+                    security and intelligent privacy controls.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <div class="icon">☁</div>
+
+                <h3>AI Powered</h3>
+
+                <p>
+                    Smart features help you search, create,
+                    edit and get things done without slowing you down.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CAMERA -->
+
+    <section class="camera" id="camera">
+
+        <div class="camera-text">
+
+            <h2>
+                Your pocket.
+                Your cinema.
+            </h2>
+
+            <p>
+                The NOVA X1 camera system combines a massive
+                sensor with intelligent image processing to
+                capture sharp, detailed photographs even when
+                the lighting gets difficult.
+            </p>
+
+        </div>
+
+        <div class="camera-spec">
+            200<br>
+            <small>MP</small>
+        </div>
+
+    </section>
+
+
+    <!-- PRICING -->
+
+    <section class="pricing" id="pricing">
+
+        <h2>
+            Ready for X1?
+        </h2>
+
+        <div class="price-card">
+
+            <p>NOVA X1 • 256GB</p>
+
+            <div class="price">
+                ₹59,999
+            </div>
+
+            <p>
+                Includes 1-year warranty and launch benefits.
+            </p>
+
+            <a href="#" class="primary">
+                Pre-order NOVA X1
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- CTA -->
+
+    <section class="cta">
+
+        <h2>
+            The future fits<br>
+            in your hand.
+        </h2>
+
+        <p>
+            Meet NOVA X1.
+        </p>
+
+        <a href="#pricing" class="primary">
+            Get yours
+        </a>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <div>
+            © 2026 NOVA
+        </div>
+
+        <div>
+            Designed for the next generation.
+        </div>
+
+    </footer>
+
+</body>
+</html>

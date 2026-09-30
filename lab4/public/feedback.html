@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Feedback - Apex Tuition Academy</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="process.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>ApexTuition</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="process.html" >Process</a></li>
+<li><a href="price.html" >Price Details</a></li>
+<li><a href="feedback.html" class="active">Feedback</a></li>
+<li><a href="login.html" >Login</a></li>
+<li><a href="registration.html" class="btn-nav">Register</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+<div class="page-title">
+    <h1>Student & Parent Feedback</h1>
+    <p>See what our students say and share your own learning experience with us.</p>
+</div>
+
+<div class="form-card" style="max-width: 650px;">
+    <h2 style="font-size: 1.4rem; color: var(--primary-color); margin-bottom: 1rem; text-align: center;">Submit Your Review</h2>
+    <form action="#" method="POST">
+        <div class="form-row">
+            <div class="form-group">
+                <label for="reviewer_name"><i class="fa-solid fa-user"></i> Your Name</label>
+                <input type="text" id="reviewer_name" name="reviewer_name" placeholder="Sarah Jenkins" required>
+            </div>
+            <div class="form-group">
+                <label for="role"><i class="fa-solid fa-user-graduate"></i> I am a...</label>
+                <select id="role" name="role" required>
+                    <option value="student">Student</option>
+                    <option value="parent">Parent</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label for="course_taken"><i class="fa-solid fa-book"></i> Subject / Course</label>
+                <input type="text" id="course_taken" name="course_taken" placeholder="Grade 10 Mathematics" required>
+            </div>
+            <div class="form-group">
+                <label for="rating"><i class="fa-solid fa-star"></i> Rating</label>
+                <select id="rating" name="rating" required>
+                    <option value="5">⭐⭐⭐⭐⭐ (5/5 Exceptional)</option>
+                    <option value="4">⭐⭐⭐⭐ (4/5 Very Good)</option>
+                    <option value="3">⭐⭐⭐ (3/5 Average)</option>
+                    <option value="2">⭐⭐ (2/5 Needs Improvement)</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="feedback_message"><i class="fa-solid fa-comment-dots"></i> Your Review</label>
+            <textarea id="feedback_message" name="feedback_message" rows="4" placeholder="Tell us about your experience with Apex Tuition Academy..." required></textarea>
+        </div>
+
+        <button type="submit" class="btn-submit"><i class="fa-solid fa-paper-plane"></i> Submit Feedback</button>
+    </form>
+</div>
+
+<div class="testimonials-grid">
+    <div class="testimonial-card">
+        <div class="rating">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p>"Apex Tuition transformed my Physics grade from a C to an A+ in just three months! The tutors explain difficult concepts with real-life examples."</p>
+        <div class="author-info">
+            <div class="author-avatar">EM</div>
+            <div>
+                <strong style="display: block;">Emily Miller</strong>
+                <span style="font-size: 0.85rem; color: var(--text-muted);">Grade 11 Student</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="testimonial-card">
+        <div class="rating">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p>"As a parent, I love the regular progress updates and weekly test analyses. My son has gained so much confidence in Mathematics."</p>
+        <div class="author-info">
+            <div class="author-avatar">RD</div>
+            <div>
+                <strong style="display: block;">Robert Davies</strong>
+                <span style="font-size: 0.85rem; color: var(--text-muted);">Parent of Grade 8 Student</span>
+            </div>
+        </div>
+    </div>
+
+    <div class="testimonial-card">
+        <div class="rating">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p>"The teachers are extremely patient and always available for doubt resolution even outside class hours. Highly recommended tuition classes!"</p>
+        <div class="author-info">
+            <div class="author-avatar">AS</div>
+            <div>
+                <strong style="display: block;">Aarav Sharma</strong>
+                <span style="font-size: 0.85rem; color: var(--text-muted);">Grade 12 Senior</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4><i class="fa-solid fa-graduation-cap"></i> Apex Tuition Academy</h4>
+                <p>Empowering students with personalized coaching, expert tutors, and proven academic success strategies.</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://youtube.com" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="process.html"><i class="fa-solid fa-chevron-right"></i> Learning Process</a></li>
+                    <li><a href="price.html"><i class="fa-solid fa-chevron-right"></i> Course Pricing</a></li>
+                    <li><a href="feedback.html"><i class="fa-solid fa-chevron-right"></i> Student Reviews</a></li>
+                    <li><a href="registration.html"><i class="fa-solid fa-chevron-right"></i> Student Registration</a></li>
+                    <li><a href="login.html"><i class="fa-solid fa-chevron-right"></i> Student Portal Login</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <ul class="footer-links">
+                    <li><i class="fa-solid fa-location-dot"></i> 123 Education Hub, Sector 4</li>
+                    <li><i class="fa-solid fa-phone"></i> +1 (800) 555-8848</li>
+                    <li><i class="fa-solid fa-envelope"></i> info@apextuition.com</li>
+                    <li><i class="fa-solid fa-clock"></i> Mon - Sat: 8:00 AM - 8:00 PM</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Apex Tuition Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

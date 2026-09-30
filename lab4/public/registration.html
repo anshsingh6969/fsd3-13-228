@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration - Apex Tuition Academy</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <a href="process.html" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>ApexTuition</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="process.html" >Process</a></li>
+<li><a href="price.html" >Price Details</a></li>
+<li><a href="feedback.html" >Feedback</a></li>
+<li><a href="login.html" >Login</a></li>
+<li><a href="registration.html" class="btn-nav active">Register</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        
+<div class="page-title">
+    <h1>Student Registration</h1>
+    <p>Join Apex Tuition Academy today and accelerate your learning journey!</p>
+</div>
+
+<div class="form-card">
+    <form action="#" method="POST">
+        <div class="form-row">
+            <div class="form-group">
+                <label for="first_name"><i class="fa-solid fa-user"></i> First Name</label>
+                <input type="text" id="first_name" name="first_name" placeholder="John" required>
+            </div>
+            <div class="form-group">
+                <label for="last_name"><i class="fa-solid fa-user"></i> Last Name</label>
+                <input type="text" id="last_name" name="last_name" placeholder="Doe" required>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="email"><i class="fa-solid fa-envelope"></i> Email Address</label>
+            <input type="email" id="email" name="email" placeholder="john.doe@example.com" required>
+        </div>
+
+        <div class="form-group">
+            <label for="phone"><i class="fa-solid fa-phone"></i> Phone Number</label>
+            <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000" required>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label for="grade"><i class="fa-solid fa-book-open"></i> Grade / Class</label>
+                <select id="grade" name="grade" required>
+                    <option value="">Select Grade</option>
+                    <option value="primary">Grades 1 - 5 (Primary)</option>
+                    <option value="middle">Grades 6 - 8 (Middle School)</option>
+                    <option value="high">Grades 9 - 10 (High School)</option>
+                    <option value="senior">Grades 11 - 12 (Senior High)</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="subject"><i class="fa-solid fa-flask"></i> Primary Subject</label>
+                <select id="subject" name="subject" required>
+                    <option value="">Select Subject</option>
+                    <option value="math">Mathematics</option>
+                    <option value="physics">Physics</option>
+                    <option value="chemistry">Chemistry</option>
+                    <option value="biology">Biology</option>
+                    <option value="english">English Literature</option>
+                    <option value="all">All-in-One Program</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="form-row">
+            <div class="form-group">
+                <label for="password"><i class="fa-solid fa-lock"></i> Password</label>
+                <input type="password" id="password" name="password" placeholder="Create password" required>
+            </div>
+            <div class="form-group">
+                <label for="confirm_password"><i class="fa-solid fa-lock"></i> Confirm Password</label>
+                <input type="password" id="confirm_password" name="confirm_password" placeholder="Confirm password" required>
+            </div>
+        </div>
+
+        <div class="form-group" style="display: flex; gap: 8px; align-items: center;">
+            <input type="checkbox" id="terms" style="width: auto;" required>
+            <label for="terms" style="margin-bottom: 0; font-weight: 400;">I agree to the <a href="#" style="color: var(--primary-color);">Terms of Service</a> & <a href="#" style="color: var(--primary-color);">Privacy Policy</a></label>
+        </div>
+
+        <button type="submit" class="btn-submit"><i class="fa-solid fa-user-plus"></i> Complete Registration</button>
+    </form>
+    <p style="text-align: center; margin-top: 1.5rem; font-size: 0.9rem;">
+        Already have an account? <a href="login.html" style="color: var(--primary-color); font-weight: 600;">Log In here</a>
+    </p>
+</div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4><i class="fa-solid fa-graduation-cap"></i> Apex Tuition Academy</h4>
+                <p>Empowering students with personalized coaching, expert tutors, and proven academic success strategies.</p>
+                <div class="social-icons">
+                    <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://youtube.com" target="_blank" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="process.html"><i class="fa-solid fa-chevron-right"></i> Learning Process</a></li>
+                    <li><a href="price.html"><i class="fa-solid fa-chevron-right"></i> Course Pricing</a></li>
+                    <li><a href="feedback.html"><i class="fa-solid fa-chevron-right"></i> Student Reviews</a></li>
+                    <li><a href="registration.html"><i class="fa-solid fa-chevron-right"></i> Student Registration</a></li>
+                    <li><a href="login.html"><i class="fa-solid fa-chevron-right"></i> Student Portal Login</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <ul class="footer-links">
+                    <li><i class="fa-solid fa-location-dot"></i> 123 Education Hub, Sector 4</li>
+                    <li><i class="fa-solid fa-phone"></i> +1 (800) 555-8848</li>
+                    <li><i class="fa-solid fa-envelope"></i> info@apextuition.com</li>
+                    <li><i class="fa-solid fa-clock"></i> Mon - Sat: 8:00 AM - 8:00 PM</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Apex Tuition Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
